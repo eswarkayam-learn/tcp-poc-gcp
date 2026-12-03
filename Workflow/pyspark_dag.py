@@ -13,7 +13,7 @@ from airflow.providers.google.cloud.operators.dataproc import (
 PROJECT_ID = "project-d55701ac-6b7d-4f96-84c"
 REGION = "us-east1"
 CLUSTER_NAME = "tcp-poc-cluster"
-COMPOSER_BUCKET = "dev-tcp-bq-datalake"
+COMPOSER_BUCKET = "us-central1-tcp-poc-airflow-d4906919-bucket"
 
 GCS_JOB_FILE_1 = f"gs://{COMPOSER_BUCKET}/data/INGESTION/ReadMySQLData.py"
 PYSPARK_JOB_1 = {
